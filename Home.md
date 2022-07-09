@@ -1,1 +1,1 @@
-#**** Welcome to the tasty.pl wiki!
+# Welcome to the tasty.pl wiki!
